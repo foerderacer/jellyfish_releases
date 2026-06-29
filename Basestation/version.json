@@ -1,5 +1,6 @@
 {
   "version": "1.0.1",
   "url": "https://raw.githubusercontent.com/foerderacer/jellyfish_releases/main/Basestation/firmware.bin",
+  "fs_url": "https://raw.githubusercontent.com/foerderacer/jellyfish_releases/main/Basestation/littlefs.bin",
   "notes": "Initial release 2"
 }
